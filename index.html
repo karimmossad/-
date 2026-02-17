@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عجلة اختيار الطلبة - نسخة احترافية</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="stars"></div>
+<div class="crescent"></div>
+<div class="lantern"></div>
+
+<h1>🌙 عجلة اختيار الطلبة 🌙</h1>
+
+<canvas id="wheel" width="450" height="450"></canvas>
+
+<div class="controls">
+    <button onclick="spin()">تدوير العجلة</button>
+    <button onclick="togglePresentation()">وضع العرض</button>
+    <button onclick="resetAll()">إعادة ضبط</button>
+</div>
+
+<div class="result" id="result"></div>
+<div id="actions"></div>
+
+<div class="stats">
+<h3>📊 إحصائية الاختيارات</h3>
+<ul id="statsList"></ul>
+</div>
+
+<div class="footer">
+تحت إشراف أستاذ كريــــــــــــــم مسعد — أستاذ اللغة العربية
+</div>
+
+<audio id="spinSound" src="https://assets.mixkit.co/active_storage/sfx/2003/2003-preview.mp3"></audio>
+<audio id="winSound" src="https://assets.mixkit.co/active_storage/sfx/1435/1435-preview.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
